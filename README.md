@@ -1,4 +1,4 @@
-### Oi, eu sou a Karol Menezes!
+### Oi, eu sou a [Karol Menezes](https://portifolio-karol-ten.vercel.app/)!
 
 Graduanda em **Sistemas de Informação (DCOMP/UFS)** com formação técnica em **Redes de Computadores**. Transito entre **UX/UI Design**, **Quality Assurance (QA)** e **Desenvolvimento**; unindo o olhar de quem projeta interfaces acessíveis ao rigor de quem testa fluxos críticos e garante que o código funcione na prática.
 
@@ -24,6 +24,6 @@ Graduanda em **Sistemas de Informação (DCOMP/UFS)** com formação técnica em
 
 ### Onde me encontrar
 
-- 🌐 **Portfólio:** [portifolio-karol-ten.vercel.app](https://portifolio-karol-ten.vercel.app)
-- 💼 **LinkedIn:** [linkedin.com/in/karol-menezes](https://www.linkedin.com/in/karol-menezes-45aa38331/)
+- 🌐 **[Portfólio](https://portifolio-karol-ten.vercel.app)**
+- 💼 **[LinkedIn](https://www.linkedin.com/in/karol-menezes-45aa38331/)**
 - 📫 **Contato:** sthefanny.karolmenezes@gmail.com 
